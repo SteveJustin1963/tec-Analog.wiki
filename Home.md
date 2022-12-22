@@ -1,6 +1,7 @@
 Welcome to the tec-Analog wiki!
 
-ntegrate the method of Statistical Learning and analog computing
+Integrate the method of Statistical Learning and analog computing
+
 The method of statistical learning refers to a set of techniques used to model and make predictions based on data. These techniques include linear regression, logistic regression, support vector machines, and decision trees, among others.
 
 Analog computing, on the other hand, refers to a type of computation that uses continuous physical variables, such as electrical voltage or current, to represent and process data.
