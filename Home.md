@@ -2,7 +2,7 @@
 ## Integrate Statistical Learning with analog computing
 The integration of `statistical learning` and `analog computing` can be a powerful approach for modeling and predicting complex systems, especially when high accuracy and real-time performance are required.
 
-## statistical learning 
+## Statistical learning 
 refers to a set of techniques used to model and make predictions based on data. These techniques include 
 - linear regression, 
 - logistic regression, 
