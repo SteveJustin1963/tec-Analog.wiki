@@ -57,4 +57,5 @@ It's important to keep in mind the following when using the coefficients obtaine
 - https://github.com/SteveJustin1963/tec-Analog
 - https://github.com/SteveJustin1963/tec-Analog-CPLD-THAT
 - https://github.com/SteveJustin1963/tec-Analog-PEAC/tree/master
+- https://github.com/SteveJustin1963/tec-Stochastic
 
