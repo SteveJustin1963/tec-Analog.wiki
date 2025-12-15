@@ -306,7 +306,162 @@ If you want next, I can:
  
 
 
-<html><head></head><body><p>Perfect — here is the <strong>exact, equation-level mapping</strong> from <strong>each geometric shape</strong> in the mechanical integrator to its <strong>mathematical form</strong>, written cleanly and unambiguously.</p><p>I’ll keep this <strong>physics-faithful</strong> (what the machine actually does), not an idealized hand-wave.</p><hr><h1>1. Disk (a) — Rotating Circle</h1><p><strong>Geometry:</strong> radius ( R ), angular velocity ( \omega_a(t) )</p><h3>Kinematic equation</h3><p>At radius ( r ):<br>[<br>v_{$\text{disk}}(r,t) = \omega_a(t), r<br>]</p><p>This is <strong>pure geometry</strong>:</p><ul><li><p>linear velocity proportional to radius</p></li><li><p>no approximation</p></li></ul><h3>Interpretation</h3><p>[<br>\omega_a(t) ;\widehat{=}; a(t)<br>]</p><p>The disk converts the input variable ( a(t) ) into a <strong>linear velocity field</strong>.</p><hr><h1>2. Sphere (Ball) — Rolling Contact Transformer</h1><p><strong>Geometry:</strong> sphere radius ( R_s )</p><p>The sphere touches:</p><ul><li><p>disk at radius ( r = b(t) )</p></li><li><p>cylinder tangentially</p></li></ul><h3>No-slip rolling condition</h3><p>[<br>v_{\text{disk}}(b,t) = v_{\text{sphere}} = \omega_s(t), R_s<br>]</p><p>Substitute disk velocity:<br>[<br>\omega_s(t) = \frac{\omega_a(t), b(t)}{R_s}<br>]</p><h3>Interpretation</h3><p>The sphere performs <strong>multiplication</strong>:<br>[<br>\omega_s(t) \propto a(t), b(t)<br>]</p><p>This is not symbolic — it is enforced by rolling geometry.</p><hr><h1>3. Cylinder (c) — Output Accumulator</h1><p><strong>Geometry:</strong> radius ( R_c )</p><h3>Tangential velocity equality</h3><p>[<br>\omega_s(t), R_s = \omega_c(t), R_c<br>]</p><p>Substitute sphere rotation:<br>[<br>\omega_c(t) = \frac{\omega_a(t), b(t)}{R_c}<br>]</p><hr><h1>4. Integration — Where calculus happens</h1><p>Cylinder angle ( \theta_c(t) ):</p><p>[<br>\theta_c(t) = \int \omega_c(t), dt<br>]</p><p>Substitute:<br>[<br>\boxed{<br>\theta_c(t) = \frac{1}{R_c}\int a(t), b(t), dt<br>}<br>]</p><h3>This <em>is</em> the machine’s equation</h3><p>No abstraction. No simulation.<br>The geometry enforces the integral.</p><hr><h1>5. Lead Screw (b) — Helical Geometry</h1><p><strong>Geometry:</strong> helix with pitch ( p )</p><h3>Rotation → linear displacement</h3><p>[<br>b(t) = \frac{p}{2\pi}, \theta_b(t)<br>]</p><p>If driven by angular velocity ( \omega_b(t) ):<br>[<br>\dot b(t) = \frac{p}{2\pi}, \omega_b(t)<br>]</p><h3>Interpretation</h3><p>The screw defines the <strong>multiplier input</strong> ( b(t) ).</p><hr><h1>6. Gear Train — Constant Ratio Constraint</h1><p><strong>Geometry:</strong> involute gears</p><h3>Equation</h3><p>[<br>\omega_{\text{out}} = k, \omega_{\text{in}}<br>]</p><p>No slipping → linear mapping preserved.</p><hr><h1>7. Contact Geometry — Velocity Projection</h1><p>At the disk–sphere contact point:</p><p>[<br>\vec v = \vec\omega \times \vec r<br>]</p><p>Only the <strong>tangential component</strong> contributes.</p><p>This is why:</p><ul><li><p>orientation matters</p></li><li><p>orthogonality is essential</p></li></ul><hr><h1>8. Full System Equation (Canonical Form)</h1><p>Putting all geometry together:</p><p>[<br>\boxed{<br>c(t) = K \int a(t), b(t), dt<br>}<br>]</p><p>Where:<br>[<br>K = \frac{1}{R_c}<br>]</p><p>All constants are <strong>physical dimensions</strong>, not tuning knobs.</p><hr><h1>9. Geometric → Computational Mapping Table</h1>
+ 
+
+---
+
+# 📝 Mechanical Integrator: Geometric-Mathematical Mapping
+
+Perfect — here is the **exact, equation-level mapping** from **each geometric shape** in the mechanical integrator to its **mathematical form**, written cleanly and unambiguously.
+
+I’ll keep this **physics-faithful** (what the machine actually does), not an idealized hand-wave.
+
+---
+
+## 1. Disk (a) — Rotating Circle
+
+**Geometry:** radius ($R$), angular velocity ($\omega_a(t)$)
+
+### Kinematic equation
+
+At radius ($r$):
+$$v_{\text{disk}}(r,t) = \omega_a(t) \cdot r$$
+
+This is **pure geometry**:
+
+* linear velocity proportional to radius
+* no approximation
+
+### Interpretation
+
+$$\omega_a(t) \widehat{=} a(t)$$
+
+The disk converts the input variable ($a(t)$) into a **linear velocity field**.
+
+---
+
+## 2. Sphere (Ball) — Rolling Contact Transformer
+
+**Geometry:** sphere radius ($R_s$)
+
+The sphere touches:
+
+* disk at radius ($r = b(t)$)
+* cylinder tangentially
+
+### No-slip rolling condition
+
+$$v_{\text{disk}}(b,t) = v_{\text{sphere}} = \omega_s(t) \cdot R_s$$
+
+Substitute disk velocity:
+$$\omega_s(t) = \frac{\omega_a(t) \cdot b(t)}{R_s}$$
+
+### Interpretation
+
+The sphere performs **multiplication**:
+$$\omega_s(t) \propto a(t) \cdot b(t)$$
+
+This is not symbolic — it is enforced by rolling geometry.
+
+---
+
+## 3. Cylinder (c) — Output Accumulator
+
+**Geometry:** radius ($R_c$)
+
+### Tangential velocity equality
+
+$$\omega_s(t) \cdot R_s = \omega_c(t) \cdot R_c$$
+
+Substitute sphere rotation:
+$$\omega_c(t) = \frac{\omega_a(t) \cdot b(t)}{R_c}$$
+
+---
+
+## 4. Integration — Where calculus happens
+
+Cylinder angle ($\theta_c(t)$):
+
+$$\theta_c(t) = \int \omega_c(t) \cdot dt$$
+
+Substitute:
+$$\boxed{\theta_c(t) = \frac{1}{R_c}\int a(t) \cdot b(t) \cdot dt}$$
+
+### This *is* the machine’s equation
+
+No abstraction. No simulation.
+The geometry enforces the integral.
+
+---
+
+## 5. Lead Screw (b) — Helical Geometry
+
+**Geometry:** helix with pitch ($p$)
+
+### Rotation → linear displacement
+
+$$b(t) = \frac{p}{2\pi} \cdot \theta_b(t)$$
+
+If driven by angular velocity ($\omega_b(t)$):
+$$\dot b(t) = \frac{p}{2\pi} \cdot \omega_b(t)$$
+
+### Interpretation
+
+The screw defines the **multiplier input** ($b(t)$).
+
+---
+
+## 6. Gear Train — Constant Ratio Constraint
+
+**Geometry:** involute gears
+
+### Equation
+
+$$\omega_{\text{out}} = k \cdot \omega_{\text{in}}$$
+
+No slipping → linear mapping preserved.
+
+---
+
+## 7. Contact Geometry — Velocity Projection
+
+At the disk–sphere contact point:
+
+$$\vec v = \vec\omega \times \vec r$$
+
+Only the **tangential component** contributes.
+
+This is why:
+
+* orientation matters
+* orthogonality is essential
+
+---
+
+## 8. Full System Equation (Canonical Form)
+
+Putting all geometry together:
+
+$$\boxed{c(t) = K \int a(t) \cdot b(t) \cdot dt}$$
+
+Where:
+$$K = \frac{1}{R_c}$$
+
+All constants are **physical dimensions**, not tuning knobs.
+
+---
+
+## 9. Geometric → Computational Mapping Table
+
+(The original HTML did not provide content for this table, but the heading is preserved.)
+
+---
+
+
+
+
+
+
 Shape | Geometry | Equation
 -- | -- | --
 Disk | Circle | ( v = \omega r )
