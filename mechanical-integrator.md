@@ -464,11 +464,11 @@ All constants are **physical dimensions**, not tuning knobs.
 
 Shape | Geometry | Equation
 -- | -- | --
-Disk | Circle | ( v = \omega r )
-Sphere | Rolling sphere | ( \omega_s = \omega_a b / R_s )
-Cylinder | Accumulator | ( \theta = \int \omega dt )
-Screw | Helix | ( b = \tfrac{p}{2\pi}\theta )
-Gear | Involute | ( \omega_2 = k\omega_1 )
+Disk | Circle | ( $v = \omega r$ )
+Sphere | Rolling sphere | ( $\omega_s = \omega_a b / R_s$ )
+Cylinder | Accumulator | ( $\theta = \int \omega dt$ )
+Screw | Helix | ( $b = \tfrac{p}{2\pi}\theta$ )
+Gear | Involute | ( $\omega_2 = k\omega_1$ )
 
 <hr><h1>10. One sentence that matters</h1><blockquote><p><strong>The integrator works because Euclidean geometry enforces the product rule before time integration occurs.</strong></p></blockquote><p>No software.<br>No symbols.<br>Just geometry → motion → calculus.</p><hr><h2>Next logical steps (you choose)</h2><ol><li><p>Translate this <strong>1-to-1 into Octave</strong></p></li><li><p>Express it as a <strong>state-space system</strong></p></li><li><p>Show the <strong>memristor-equivalent equations</strong></p></li><li><p>Encode it in <strong>MINT primitives</strong></p></li><li><p>Derive <strong>error terms</strong> (slip, compliance, noise)</p></li></ol><p>Say the number — we continue immediately.</p></body></html>
 
