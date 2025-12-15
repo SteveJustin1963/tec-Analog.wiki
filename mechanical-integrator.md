@@ -26,11 +26,11 @@ This is the core element of machines like the **Vannevar Bush Differential Analy
 ### Mathematically
 
 The device performs something equivalent to:
-
+```math
 [
 c(t) = \int a(t), b(t), dt
 ]
-
+```
 * Disk speed → ( a(t) )
 * Sphere position → ( b(t) )
 * Cylinder rotation → output ( c(t) )
@@ -80,9 +80,11 @@ Below is a **complete geometric analysis** of *every shape* in that diagram — 
 ### Why a circle?
 
 * Tangential velocity varies **linearly with radius**:
+```math
   [
   v(r) = \omega r
   ]
+```
 * This gives a **perfect geometric multiplier**
 
 ### Computational role
@@ -148,10 +150,11 @@ The sphere is a **geometric Jacobian**:
 
 * Accumulates rotation over time
 * Output is proportional to:
+```math
   [
   \int a(t),b(t),dt
   ]
-
+```
 ### Deep insight
 
 The cylinder is the **time accumulator**.
@@ -395,10 +398,11 @@ Rotation stores history. Stop time → state remains.
 **Math enforced**
 
 * Rotation ↔ translation
+```math
   [
   x = \frac{p}{2\pi}\theta
   ]
-
+```
 **Used for**
 
 * Coefficients
@@ -571,10 +575,11 @@ Cones turn multiplication into translation.
 ## 15. Memristive Shapes — **Integral of History**
 
 **Math enforced**
+```math
 [
 R(t) = f!\left(\int i(t),dt\right)
 ]
-
+```
 **Used for**
 
 * Learning
@@ -642,11 +647,11 @@ A ruled surface lets a straight line slide while preserving constraints.
 
 * Minimax conditions
 * Instability vs stability
-
+```math
 [
 \frac{\partial^2 f}{\partial x^2} \cdot \frac{\partial^2 f}{\partial y^2} < 0
 ]
-
+```
 **Used for**
 
 * Control systems
@@ -693,11 +698,11 @@ A Möbius strip is a **geometric XOR gate**.
 
 * Group theory (braid groups)
 * Non-commutativity
-
+```math
 [
 \sigma_1 \sigma_2 \neq \sigma_2 \sigma_1
 ]
-
+```
 **Used for**
 
 * Topological computing
@@ -778,10 +783,11 @@ A cube → 3 independent binary axes.
 *(soap films)*
 
 **Math enforced**
+```math
 [
 \nabla^2 f = 0
 ]
-
+```
 **Used for**
 
 * Solving Laplace’s equation
@@ -808,10 +814,11 @@ A cube → 3 independent binary axes.
 ## 12. Lissajous Figures — **Frequency Ratios**
 
 **Math enforced**
+```math
 [
 x = \sin(at),\quad y = \sin(bt)
 ]
-
+```
 **Used for**
 
 * Analog frequency measurement
